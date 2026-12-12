@@ -134,6 +134,17 @@ Desenvolvimento de automações voltadas à otimização de processos e reduçã
 
 ---
 
+---
+
+## 📊 Estatísticas do GitHub
+
+<p align="center">
+  <img height="165" src="https://github-readme-stats.vercel.app/api?username=PauloVRCardoso&show_icons=true&theme=github_dark&locale=pt-br&hide_border=true" alt="Estatísticas do GitHub">
+  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=PauloVRCardoso&layout=compact&theme=github_dark&locale=pt-br&hide_border=true" alt="Linguagens mais utilizadas">
+</p>
+
+---
+
 ## 📬 Contato
 
 - Localização: São José dos Campos — SP, Brasil.
