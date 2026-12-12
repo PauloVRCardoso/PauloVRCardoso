@@ -1,3 +1,7 @@
+<p align="center">
+  <img src="./banner.png" alt="Paulo Cardoso - Engenharia de Software" width="100%">
+</p>
+
 <h1 align="center">Olá, eu sou Paulo Cardoso!</h1>
 
 <h3 align="center">
