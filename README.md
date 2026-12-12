@@ -139,8 +139,8 @@ Desenvolvimento de automações voltadas à otimização de processos e reduçã
 ## 📊 Estatísticas do GitHub
 
 <p align="center">
-  <img height="180" src="https://github-readme-stats.vercel.app/api?username=PauloVRCardoso&show_icons=true&theme=github_dark&locale=pt-br&hide_border=true" alt="Estatísticas do GitHub">
-  <img height="180" src="https://github-readme-stats.vercel.app/api/top-langs/?username=PauloVRCardoso&layout=compact&theme=github_dark&locale=pt-br&hide_border=true&card_width=320&langs_count=6" alt="Linguagens mais utilizadas">
+  <img width="49%" src="https://github-readme-stats.vercel.app/api?username=PauloVRCardoso&show_icons=true&theme=github_dark&locale=pt-br&hide_border=true&card_width=450&custom_title=Estatísticas%20do%20GitHub" alt="Estatísticas do GitHub">
+  <img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=PauloVRCardoso&layout=normal&theme=github_dark&locale=pt-br&hide_border=true&card_width=450" alt="Linguagens mais utilizadas">
 </p>
 
 ---
