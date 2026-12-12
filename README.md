@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="./banner.png" alt="Paulo Cardoso - Engenharia de Software" width="100%">
+  <img src="./Banner%20de%20Engenharia%20de%20Software%20Neon.png" alt="Paulo Cardoso - Engenharia de Software" width="100%">
 </p>
 
 <h1 align="center">Olá, eu sou Paulo Cardoso!</h1>
